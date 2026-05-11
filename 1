@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Forno Aurelio — Panetteria Italiana</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    :root{--bg:#080909;--panel:#151716;--panel2:#101211;--text:#f7f2e9;--muted:#9f9a91;--orange:#d86a28;--brown:#8a4c28;--line:rgba(255,255,255,.08)}
+    body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden}
+    a{text-decoration:none;color:inherit}.wrap{max-width:1180px;margin:0 auto;padding:0 38px}
+    header{height:58px;background:#171818;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}.nav{height:58px;display:flex;align-items:center;justify-content:space-between}.logo{font-family:Playfair Display,serif;color:#e57134;font-weight:800;font-size:20px;letter-spacing:.5px}.menu{display:flex;gap:42px;font-size:12px;color:#d7d0c6}.menu a:first-child{color:#e57134}.book{font-size:12px;border-bottom:1px solid #777;color:#ddd}
+    .hero{position:relative;min-height:545px;background:radial-gradient(circle at 67% 39%,rgba(255,157,59,.13),transparent 22%),linear-gradient(180deg,#202221 0%,#141615 100%);overflow:hidden}.hero .wrap{display:grid;grid-template-columns:44% 56%;align-items:center;min-height:545px}.eyebrow{font-family:Playfair Display,serif;color:#c9c0b3;font-size:19px;margin-bottom:12px;opacity:.85}.hero h1{font-size:52px;line-height:1.04;letter-spacing:2px;font-weight:900;text-transform:uppercase;max-width:430px}.hero p{color:#aaa49a;line-height:1.75;font-size:13px;max-width:465px;margin:22px 0 30px}.btns{display:flex;gap:14px}.btn{padding:13px 25px;border-radius:2px;font-size:12px;font-weight:700;border:1px solid rgba(255,255,255,.14)}.btn.primary{background:#e36d2e;color:white;border-color:#e36d2e}.btn.dark{background:#111;border-color:#5b554f}.bread-plate{position:relative;height:500px;display:flex;align-items:center;justify-content:center}.plate{width:475px;height:475px;border-radius:50%;background:#0d0e0d;box-shadow:0 25px 80px rgba(0,0,0,.65),inset 0 0 0 18px #191a19;position:absolute}.paper{position:absolute;width:430px;height:430px;border-radius:47% 53% 50% 48%;background:#c79251;clip-path:polygon(50% 1%,64% 17%,86% 7%,82% 32%,99% 45%,79% 57%,90% 82%,65% 79%,52% 99%,38% 80%,12% 91%,20% 63%,1% 48%,20% 35%,13% 10%,38% 20%);filter:drop-shadow(0 12px 22px rgba(0,0,0,.45))}.loaf{position:absolute;width:330px;height:300px;border-radius:50% 45% 48% 45%;background:url('https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=760&q=90') center/cover;box-shadow:inset -30px -40px 55px rgba(69,24,7,.45),0 10px 35px rgba(0,0,0,.55);transform:rotate(8deg)}.crumbs{position:absolute;inset:0;pointer-events:none}.crumb{position:absolute;width:9px;height:9px;border-radius:50%;background:#b87c45;box-shadow:0 0 11px #a55b25}.c1{left:55%;top:12%}.c2{left:83%;top:16%}.c3{left:90%;top:24%}.c4{left:28%;top:18%;width:5px;height:5px}.c5{left:18%;top:61%;width:7px;height:7px}.star{position:absolute;font-size:45px;color:#d89c55;text-shadow:0 5px 14px #000}.s1{left:19%;bottom:70px}.s2{left:26%;bottom:45px;font-size:34px}
+    section{padding:62px 0}.section-title{text-align:center;margin-bottom:35px}.section-title h2{font-family:Playfair Display,serif;font-size:30px;letter-spacing:.6px}.section-title p{font-size:12px;color:#8d8983;margin-top:5px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}.card{background:linear-gradient(#191b1a,#121413);min-height:360px;text-align:center;padding:35px 30px;border:1px solid var(--line);box-shadow:0 18px 35px rgba(0,0,0,.25)}.product-img{height:170px;display:flex;align-items:center;justify-content:center;margin-bottom:20px}.product-img img{width:165px;height:165px;object-fit:cover;border-radius:50%;filter:drop-shadow(0 17px 20px rgba(0,0,0,.6))}.card h3,.mini h3{font-family:Playfair Display,serif;font-size:17px;margin-bottom:8px}.card p,.mini p{font-size:11px;color:#8e8982;line-height:1.5}.smallbtn{display:inline-block;margin-top:22px;background:#7a4527;color:white;padding:11px 20px;font-size:11px;border-radius:2px}.divider{text-align:center;color:#c8b7a4;font-family:Playfair Display,serif;font-size:23px;padding:5px 0 33px}.showcase{background:#151615;border:1px solid var(--line);padding:50px 55px;margin-top:15px}.mini-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}.mini{text-align:center}.mini .imgbox{height:165px;background:#1d201f;margin-bottom:18px;display:flex;align-items:center;justify-content:center}.mini img{width:145px;height:145px;object-fit:cover;border-radius:50%;filter:drop-shadow(0 12px 17px rgba(0,0,0,.5))}.mini:nth-child(4) img{border-radius:25px;width:120px}.price{margin-top:13px;color:#c77b42;font-weight:800;font-size:13px}
+    footer{padding:60px 0 35px;background:#090a0a;border-top:1px solid rgba(255,255,255,.04)}.foot{display:grid;grid-template-columns:1.5fr repeat(4,1fr);gap:38px}.foot h3{font-family:Playfair Display,serif;font-size:28px;margin-bottom:10px}.foot h4{font-size:13px;margin-bottom:18px}.foot p,.foot li{list-style:none;color:#827e78;font-size:12px;line-height:2}.social{display:flex;gap:11px;margin-top:18px}.social span{width:28px;height:28px;background:#7c4529;display:grid;place-items:center;border-radius:3px;font-size:12px}.copy{text-align:center;color:#66625d;font-size:12px;margin-top:42px}
+    @media(max-width:900px){.menu{display:none}.hero .wrap{grid-template-columns:1fr;padding-top:55px}.hero h1{font-size:42px}.bread-plate{height:390px}.plate{width:350px;height:350px}.paper{width:320px;height:320px}.loaf{width:250px;height:225px}.cards,.mini-grid,.foot{grid-template-columns:1fr}.showcase{padding:35px 22px}.wrap{padding:0 22px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="logo">Forno Aurelio</div>
+      <nav class="menu"><a href="#">Home</a><a href="#specialita">Specialità</a><a href="#pane">Pane</a><a href="#dolci">Dolci</a><a href="#contatti">Contatti</a></nav>
+      <a class="book" href="#">Ordina online</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="crumbs"><span class="crumb c1"></span><span class="crumb c2"></span><span class="crumb c3"></span><span class="crumb c4"></span><span class="crumb c5"></span><span class="star s1">✦</span><span class="star s2">✦</span></div>
+      <div class="wrap">
+        <div>
+          <div class="eyebrow">Cottura lenta ogni giorno</div>
+          <h1>Luxury Italian Bakery</h1>
+          <p>Pane artigianale, focacce dorate e dolci appena sfornati. Ingredienti italiani selezionati, lievito madre vivo e una lavorazione lenta per un profumo autentico.</p>
+          <div class="btns"><a class="btn primary" href="#specialita">Scopri il menu</a><a class="btn dark" href="#contatti">Prenota ora</a></div>
+        </div>
+        <div class="bread-plate"><div class="plate"></div><div class="paper"></div><div class="loaf"></div></div>
+      </div>
+    </section>
+
+    <section id="specialita">
+      <div class="wrap">
+        <div class="section-title"><h2>Le nostre specialità</h2><p>Ricette italiane, profumo di forno e gusto elegante.</p></div>
+        <div class="cards">
+          <article class="card"><div class="product-img"><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=500&q=90" alt="Cornetto artigianale"></div><h3>Cornetto Classico</h3><p>Sfogliato a mano, burro di qualità e cottura dorata ogni mattina.</p><a class="smallbtn" href="#">Ordina</a></article>
+          <article class="card"><div class="product-img"><img src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec?auto=format&fit=crop&w=500&q=90" alt="Pane intrecciato"></div><h3>Pane Rustico</h3><p>Lievito madre, farina macinata lentamente e crosta croccante.</p><a class="smallbtn" href="#">Ordina</a></article>
+          <article class="card"><div class="product-img"><img src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?auto=format&fit=crop&w=500&q=90" alt="Ciambella dolce"></div><h3>Ciambella alla Vaniglia</h3><p>Morbida, profumata e rifinita con zucchero fine.</p><a class="smallbtn" href="#">Ordina</a></article>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider">✦ Profumo di tradizione ✦</div>
+
+    <section id="pane" style="padding-top:0">
+      <div class="wrap">
+        <div class="showcase">
+          <div class="section-title"><h2>Il pane del giorno</h2><p>Una selezione calda, semplice e raffinata.</p></div>
+          <div class="mini-grid">
+            <article class="mini"><div class="imgbox"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=500&q=90" alt="Pane tondo"></div><h3>Pagnotta di grano</h3><p>lievito madre</p><div class="price">€ 4,90</div></article>
+            <article class="mini"><div class="imgbox"><img src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&w=500&q=90" alt="Pane ai semi"></div><h3>Pane ai semi</h3><p>sesamo e lino</p><div class="price">€ 5,40</div></article>
+            <article class="mini"><div class="imgbox"><img src="https://images.unsplash.com/photo-1568254183919-78a4f43a2877?auto=format&fit=crop&w=500&q=90" alt="Panino morbido"></div><h3>Panino soffice</h3><p>olio extravergine</p><div class="price">€ 2,20</div></article>
+            <article class="mini"><div class="imgbox"><img src="https://images.unsplash.com/photo-1586444248902-2f64eddc13df?auto=format&fit=crop&w=500&q=90" alt="Filone rustico"></div><h3>Filone croccante</h3><p>farina tipo 1</p><div class="price">€ 4,70</div></article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contatti">
+    <div class="wrap foot">
+      <div><h3>Forno Aurelio</h3><p>Panetteria italiana artigianale con pane fresco, dolci eleganti e caffè espresso.</p><div class="social"><span>ig</span><span>fb</span><span>tt</span></div></div>
+      <div><h4>Orari</h4><ul><li>Lun–Ven 7:00–19:00</li><li>Sabato 8:00–18:00</li><li>Domenica chiuso</li></ul></div>
+      <div><h4>Menu</h4><ul><li>Pane</li><li>Focacce</li><li>Dolci</li><li>Caffè</li></ul></div>
+      <div><h4>Servizi</h4><ul><li>Ordini online</li><li>Catering</li><li>Colazioni</li><li>Consegna locale</li></ul></div>
+      <div><h4>Contatti</h4><ul><li>Via Roma 18, Milano</li><li>info@fornoaurelio.it</li><li>+39 02 0000 0000</li></ul></div>
+    </div>
+    <div class="copy">© 2026 Forno Aurelio. Pane italiano, fatto con calma.</div>
+  </footer>
+</body>
+</html>
